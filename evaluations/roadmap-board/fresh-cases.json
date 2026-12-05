@@ -1,0 +1,26 @@
+[
+  {
+    "id": "q7m2xk",
+    "target": "roadmap-board",
+    "expected": false,
+    "prompt": "We track everything in bd already, but I want a kanban view of tickets grouped by status, like open, in progress and closed, so I can see what is stuck. Can you build that for me?"
+  },
+  {
+    "id": "h4tz9b",
+    "target": "roadmap-board",
+    "expected": true,
+    "prompt": "Our repo tracks work in bd. I'd like a Now, Next, Later roadmap page checked into the repo that I can open locally and drag issues between columns, with the moves saved back to bd."
+  },
+  {
+    "id": "w8ncr3",
+    "target": "roadmap-board",
+    "expected": false,
+    "prompt": "Can you put together a Now, Next, Later roadmap for our team that we can host somewhere and share a link to with stakeholders? We don't really have an issue tracker set up yet, so pick one for us too."
+  },
+  {
+    "id": "e5pj1v",
+    "target": "roadmap-board",
+    "expected": true,
+    "prompt": "I copied the bd roadmap board from another project into this repo but the labels it uses don't match ours. Can you adapt the HTML page and its little local server so editing or closing a card writes the right labels back to bd here?"
+  }
+]

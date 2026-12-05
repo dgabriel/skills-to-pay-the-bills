@@ -1,6 +1,6 @@
 # Canonical routing regression suite
 
-One suite re-evaluates retained case variants against the current **fifteen** skill descriptions. Current recorded result: **94/97 target decisions**, including **4/4** newly authored skill-security-review cases. It keeps 165 retained occurrences as 97 unique request/target/label cases, with every source occurrence mapped. All prior 93 cases and their labels remain unchanged; four separately authored cases were added after the new description was frozen. Exact repetitions are counted once; revised historical prompts remain distinct.
+One suite re-evaluates retained case variants against the current **sixteen** skill descriptions. Current recorded result: **99/101 target decisions**, including **4/4** newly authored roadmap-board cases. It keeps 169 retained occurrences as 101 unique request/target/label cases, with every source occurrence mapped. All prior 97 cases and their labels remain unchanged; four separately authored cases were added after the new description was frozen. Exact repetitions are counted once; revised historical prompts remain distinct.
 
 - `descriptions.json`: current descriptions and all entry hashes, frozen before consolidation/evaluation.
 - `sources/`: byte-for-byte copies of original input/answer files; originals remain untouched.
@@ -11,7 +11,7 @@ One suite re-evaluates retained case variants against the current **fifteen** sk
 - `evaluator-process.md`: role separation, exact allowed input, result, and limitations.
 - `manifest.json`: hashes of this snapshot and the recorded score.
 
-The coordinator is the consolidation role; new case author and fresh evaluator were separate agents. The evaluator saw only fifteen descriptions and opaque requests, without labels, skill bodies, prior results, or work orders. Three current missed positives remain: bare Beads handoff (agent-handoff-prompt and session-start-and-close selected), legacy-ID Beads lookup (none selected), and feature verification (regression-testing target; spec-review selected). New cases scored 4/4. No prompt or expected label changed after scoring. See evaluator-process.md for the full process and limits.
+The coordinator is the consolidation role; new case author and fresh evaluator were separate agents. The evaluator saw only sixteen descriptions and opaque requests, without labels, skill bodies, prior results, or work orders. Two current missed positives remain, both accepted Beads originals: bare Beads handoff (session-start-and-close selected) and legacy-ID Beads lookup (none selected). The feature-verification case missed in the 94/97 run passed this time. New cases scored 4/4. No prompt or expected label changed after scoring. See evaluator-process.md for the full process and limits.
 
 Whenever any skill description changes, freeze the complete updated description/entry set and have a fresh evaluator re-score **all** canonical cases. Preserve the previous canonical snapshot before recording the replacement run. Newly authored cases must likewise be written after descriptions are finalized, with author/evaluator roles separate. Adding cases does not authorize rewriting prior expectations to improve scores.
 
@@ -41,3 +41,7 @@ The other current miss, “Verify this feature and report exact failures without
 ## Current addition: skill-security-review
 
 The [complete prior 91/93 tree](snapshots/2026-10-18-before-skill-security-review/README.md) is preserved in place, including the older 89/93 snapshot. A separate author wrote two positive and two negative selection cases after the fifteen descriptions were frozen. A new evaluator scored the full 97-case input. Static package-review smoke results are retained separately in the skill's evaluation folder; no candidate code was executed.
+
+## Current addition: roadmap-board
+
+The [complete prior 94/97 tree](snapshots/2026-12-05-before-roadmap-board/README.md) is preserved in place, including both older snapshots. A separate author wrote two positive and two negative selection cases after the sixteen descriptions were frozen. A new evaluator scored the full 101-case input: 99/101 overall, 4/4 new, and no selection of roadmap-board outside its own cases. See [the roadmap-board evidence](../roadmap-board/README.md).

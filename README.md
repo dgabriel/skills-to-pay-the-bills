@@ -163,6 +163,6 @@ Maintenance helpers:
 
 The `history-derived` checker group applies to the seven paraphrase-provenance skills because their Pattern evidence sections and description exclusions need enforcement. The seven source-extracted skills instead carry source-mapped rules and extraction/license records in their provenance; their absence from this group is deliberate. Original owner-requested skills use scoped checks without claiming session-history provenance.
 
-Current routing regression: the [canonical suite](evaluations/routing-regression/README.md) scores 94/97 target cases against all fifteen descriptions (including 4/4 new security-review selection cases), separate from historical fresh-case scores. Re-score the complete set with a fresh evaluator whenever a description changes.
+Current routing regression: the [canonical suite](evaluations/routing-regression/README.md) scores 99/101 target cases against all sixteen descriptions (including 4/4 new roadmap-board selection cases), separate from historical fresh-case scores. Re-score the complete set with a fresh evaluator whenever a description changes.
 
 [Security-review evidence](evaluations/skill-security-review/README.md) separates finite static package-review fixtures from selection scores. No package review is a guarantee against malicious behavior.

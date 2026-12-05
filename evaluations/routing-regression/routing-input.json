@@ -45,6 +45,10 @@
       "description": "Triage existing automated or adversarial PR findings into fix, approved dismissal, or upstream tool bug, then verify the review gate. Use Flaught by default; not raw patch review, disabling a gate, or automatic merging."
     },
     {
+      "name": "roadmap-board",
+      "description": "Install or adapt a Now/Next/Later roadmap board in a repository that already uses Beads (bd), as one checked-in HTML page plus a localhost server that writes drags, edits and closes back to bd labels. Not for adopting a tracker, a status kanban of tickets, or a hosted or shared team roadmap."
+    },
+    {
       "name": "session-start-and-close",
       "description": "Orient or resume repository work after an interruption, give a concise where-we-are status, or close a session with durable task and Git handoff. Use Beads when present; not feature implementation, generic planning, or adopting a tracker."
     },
@@ -137,6 +141,10 @@
     {
       "id": "r-3609d47e39e47d1e",
       "prompt": "Our automated pull request checker flagged possible secret leakage in a logging change and two authorization issues. Triage these existing findings against the code: identify which need fixes, which can be dismissed with evidence, and whether any indicate a checker bug. Then verify the review gate; don't disable it or merge the change."
+    },
+    {
+      "id": "r-38333c28fabd89c5",
+      "prompt": "Can you put together a Now, Next, Later roadmap for our team that we can host somewhere and share a link to with stakeholders? We don't really have an issue tracker set up yet, so pick one for us too."
     },
     {
       "id": "r-4a6277552c3dc556",
@@ -235,6 +243,10 @@
       "prompt": "Prepare my branch for a PR under this repository policy."
     },
     {
+      "id": "r-79752bb3e59743ff",
+      "prompt": "We track everything in bd already, but I want a kanban view of tickets grouped by status, like open, in progress and closed, so I can see what is stuck. Can you build that for me?"
+    },
+    {
       "id": "r-7bcba4affbab225d",
       "prompt": "My feature branch conflicts with the current integration branch. Determine how this repository expects branches to be synced, resolve the conflicts accordingly, and prepare the resulting changes for review."
     },
@@ -261,6 +273,10 @@
     {
       "id": "r-8c6e37f4ca887674",
       "prompt": "Create a design system from this mood board."
+    },
+    {
+      "id": "r-8cf00d3bf20552b2",
+      "prompt": "I copied the bd roadmap board from another project into this repo but the labels it uses don't match ours. Can you adapt the HTML page and its little local server so editing or closing a card writes the right labels back to bd here?"
     },
     {
       "id": "r-90403b89cbccbd94",
@@ -377,6 +393,10 @@
     {
       "id": "r-d14c2d53391da075",
       "prompt": "Fix this bug directly; no review requested."
+    },
+    {
+      "id": "r-d1e8dd838da8468a",
+      "prompt": "Our repo tracks work in bd. I'd like a Now, Next, Later roadmap page checked into the repo that I can open locally and drag issues between columns, with the moves saved back to bd."
     },
     {
       "id": "r-d38ae2600f202c9c",
