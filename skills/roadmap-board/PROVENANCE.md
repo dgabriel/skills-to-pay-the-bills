@@ -2,11 +2,11 @@
 
 ## Sources
 
-- [scripts/roadmap.py](https://github.com/dgabriel/MysteryMixClub/blob/28fcaa0401c536b6cf5c5f9580d7856020243de6/scripts/roadmap.py) — `28fcaa0401c536b6cf5c5f9580d7856020243de6`.
-- [roadmap/roadmap.html](https://github.com/dgabriel/MysteryMixClub/blob/28fcaa0401c536b6cf5c5f9580d7856020243de6/roadmap/roadmap.html) — `28fcaa0401c536b6cf5c5f9580d7856020243de6`.
-- [roadmap/README.md](https://github.com/dgabriel/MysteryMixClub/blob/28fcaa0401c536b6cf5c5f9580d7856020243de6/roadmap/README.md) and [docs/adr/0040-roadmap-board-is-a-view-over-bd-labels.md](https://github.com/dgabriel/MysteryMixClub/blob/28fcaa0401c536b6cf5c5f9580d7856020243de6/docs/adr/0040-roadmap-board-is-a-view-over-bd-labels.md) — same revision (usage table, decision and tradeoffs).
+- [scripts/roadmap.py](https://github.com/dgabriel/MysteryMixClub/blob/fbae3307f5a2cf42dd5e2748e1ab9a225edf4165/scripts/roadmap.py) — `fbae3307f5a2cf42dd5e2748e1ab9a225edf4165`.
+- [roadmap/roadmap.html](https://github.com/dgabriel/MysteryMixClub/blob/fbae3307f5a2cf42dd5e2748e1ab9a225edf4165/roadmap/roadmap.html) — `fbae3307f5a2cf42dd5e2748e1ab9a225edf4165`.
+- [roadmap/README.md](https://github.com/dgabriel/MysteryMixClub/blob/fbae3307f5a2cf42dd5e2748e1ab9a225edf4165/roadmap/README.md) and [docs/adr/0040-roadmap-board-is-a-view-over-bd-labels.md](https://github.com/dgabriel/MysteryMixClub/blob/fbae3307f5a2cf42dd5e2748e1ab9a225edf4165/docs/adr/0040-roadmap-board-is-a-view-over-bd-labels.md) — same revision (usage table, decision and tradeoffs).
 
-Retrieved 2026-12-05 from a public, MIT-licensed repository owned by the library author. The tool was built for that project on the same day at the owner's request and merged before extraction; this is an owner-requested extraction of working code, not a session-history pattern.
+Retrieved 2026-12-05 from a public, MIT-licensed repository owned by the library author. The first extraction pinned `28fcaa0`; the pin moved to the later revision when the source added the project name to the board header, a change ported here as-is. The tool was built for that project on the same day at the owner's request and merged before extraction; this is an owner-requested extraction of working code, not a session-history pattern.
 
 ## Adaptation
 
