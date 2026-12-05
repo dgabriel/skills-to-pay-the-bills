@@ -2,7 +2,7 @@
 
 ## Current status
 
-As of 2026-10-18, the library contains **15 skill packages**. Skills are independently selectable; project policy and explicit owner decisions override defaults. Current checks cover structure, portable references, recorded evidence, and executable fixtures, not universal behavioral effectiveness.
+As of 2026-12-05, the library contains **16 skill packages**. The newest, roadmap-board, is not yet in the frozen routing suite, so `replay_evaluations.py` currently stops at its canonical skill-set check by design; see the roadmap-board entry below. Skills are independently selectable; project policy and explicit owner decisions override defaults. Current checks cover structure, portable references, recorded evidence, and executable fixtures, not universal behavioral effectiveness.
 
 **Latest executed checks:** `python3 scripts/check_library.py` and `python3 scripts/replay_evaluations.py` pass. Replay scores saved decisions, checks recorded fingerprints/artifacts, and executes the earlier booking-test, contrast, and review-defect fixtures. Expected assertion failures demonstrate known fixture defects; they are not application passes. These replay commands do not generate agent responses or fresh routing decisions. The old history command forwards to the same full replay; it has no separate verification logic.
 
@@ -15,6 +15,16 @@ As of 2026-10-18, the library contains **15 skill packages**. Skills are indepen
 ## History (newest first)
 
 The sections below retain the original results and pass-specific statements. “Current” inside an unchanged historical paragraph refers to that pass, not today's checkout.
+
+### Roadmap board (2026-12-05)
+
+Added an owner-requested extraction of working code: a Beads roadmap page and its sync/serve script, pinned in provenance to the merged source revision. Unlike earlier packages it bundles executable assets (one Python script, one HTML page) under `assets/`.
+
+**Executed:** `check_library.py` passes (16 packages). The host skill validator passes. A standalone copy of the package resolved all of its local links. In a throwaway Git repository with a freshly initialized bd database (prefix `demo`), the copied assets ran with a non-default `--page`: `sync` wrote the snapshot; a `--page` outside the repository was refused; the served page redirected to its own path; move, add-child and close round-tripped through bd; the board and detail APIs returned the expected columns, progress and children. The same code, before generalization, was exercised against the source project's live tracker and in a headless browser (copy, panel, edit, close/reopen, layouts) as recorded in the source pull request; that browser run is not repeated here for the generalized copy.
+
+**Security review (manual, full package):** requested authority is writing two files and optionally a hook step into a target repository, running a localhost-only server, and invoking the bd CLI for the listed write actions when the owner uses the page. The script calls bd with argv lists only (no shell), binds 127.0.0.1, rejects a foreign Host and any POST without a same-origin Origin, requires JSON with a size cap, validates ids against a pattern and existing issues, serves only the page file, and confines `--page` to the repository. The page renders all bead text through `textContent` and attributes; a scan found no `innerHTML`, `insertAdjacentHTML`, `eval`, `new Function` or `document.write`. There is no network access beyond the loopback server, no dependency installation and no delete action. Limits: static inspection plus the functional run above; no fuzzing, no adversarial browser test, no review on hosts other than macOS.
+
+**Not executed:** routing selection. The canonical suite freezes fifteen descriptions, and adding a sixteenth requires new separately authored cases and a fresh evaluator before replay passes again. No routing score is claimed for roadmap-board.
 
 ### Skill security review (2026-10-18)
 
