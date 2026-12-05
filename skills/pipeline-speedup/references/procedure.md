@@ -65,6 +65,14 @@ Measure after each change; keep each one only if it moves the number.
    lockfile, add a time component (ISO week) so the cache cannot pin stale
    resolutions indefinitely. Share one key across jobs that install the same
    tree.
+   **Check where caches are saved.** CI caches are scoped to the ref that saved
+   them. On GitHub Actions a run restores only from its own ref, its base
+   branch or the default branch, never from another pull request. If CI runs
+   only on pull requests, every cache lives under `refs/pull/N/merge` and each
+   new PR's first run misses. Save the same keys on the branches PRs read from:
+   a small warm-up workflow on push to the integration and default branches
+   (installing nothing on a hit), plus a scheduled run on the default branch if
+   a key rolls over time.
 4. **Trim fixed waits.** Service health checks polling every 10 s can add up to
    one interval after the service is ready; poll every 1-2 s with a matching
    retry ceiling.
@@ -87,8 +95,13 @@ suites (often within noise).
 - Several parallel runs (three or more) to surface order-dependent tests; fix
   such a test rather than going back to serial.
 - CI timing varies run to run, sometimes by a third. Take at least three
-  samples per configuration on cache-hit runs (re-run the same commit), report
-  ranges, and keep the simpler configuration when ranges overlap.
+  samples per configuration, report ranges, and keep the simpler configuration
+  when ranges overlap.
+- **Measure what a developer actually gets.** Re-running the same commit
+  restores that run's own caches and can overstate a caching change. Confirm
+  the caches exist on the base branch (list them with their refs), then record
+  the **first** run of a brand-new PR, with its restore logs, before claiming a
+  gain. Report cache-miss cost separately.
 
 ## 5. Safety
 

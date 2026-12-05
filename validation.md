@@ -24,6 +24,8 @@ Added an owner-requested extraction of a worked procedure from the same day's CI
 
 **Security review (manual, full package):** the scripts only read: `pytest_phases.py` parses a local file; `ci_step_times.py` calls `gh api` GET endpoints through an argv list (no shell), URL-encodes the workflow and branch, and writes nothing. No network access other than through the user's authenticated `gh`, no dependency installation, no execution of repository code. The procedure requires owner decisions before skipping, deleting or selecting tests, keeps test-only changes out of production code, and documents cache-trust limits for secret-bearing CI jobs. Limits: static inspection plus the functional runs above; GitHub Actions only for the timing script; no run on another project.
 
+**Follow-up (same day):** the source found that its CI caches, saved only under pull-request refs, never reached a new PR's first run, and that its own speedup numbers had come from re-runs. The procedure now covers cache scope, base-branch warm-up and first-run measurement; provenance is re-pinned to the corrected revision. Only `references/procedure.md` and `PROVENANCE.md` changed; the entry point is byte-identical, so the routing result below still applies.
+
 **Routing selection:** after the seventeen descriptions were frozen, a separate author wrote two positive and two negative cases and a different fresh evaluator scored the complete 105-case set with labels and prior results hidden: **103/105** overall, **4/4** new, and pipeline-speedup selected for none of the 101 earlier cases. The prior 99/101 tree is preserved as a snapshot. See [pipeline-speedup evidence](evaluations/pipeline-speedup/README.md).
 
 ### Roadmap board (2026-12-05)
