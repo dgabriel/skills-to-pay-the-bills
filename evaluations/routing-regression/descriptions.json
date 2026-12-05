@@ -29,6 +29,10 @@
       "description": "Prepare a completed web feature on its current feature branch for owner testing on local devices, including LAN reachability and a device checklist. Not staging/production deployment, native app distribution, or a test-code-only task."
     },
     {
+      "name": "pipeline-speedup",
+      "description": "Measure and shorten a project's CI and local test pipeline without testing less, by finding the job and steps that set the wall time, profiling the suite by phase, and applying the lowest-risk fix first (reuse expensive per-test setup, parallelize with isolated resources, cache dependencies), with pass counts and coverage proven unchanged. Not for fixing failing or flaky tests, skipping or deleting tests to save time, or application performance work."
+    },
+    {
       "name": "product-requirements-interview",
       "description": "Define or revise a PRD, users, core journey, MVP scope, and success signals through an interview or immediate drafting from a supplied brief. Not for implementing an already specified feature."
     },
@@ -73,6 +77,7 @@
     "docs-audit": "a0e72c2b0d68a191b2f2be4e281155e0cccba4114faf0eb28d676eb25eef59bd",
     "git-workflow": "659324d2b9563987c848350ba2f12bd226d915c5186bcef14b84c9ce0fb602b9",
     "local-test-handoff": "05e7d77dc44a6beaa0bbe3f349db2c88b7f3f2e8fdc2a3a2383573bd8c431811",
+    "pipeline-speedup": "60bea7fb0cf8579766df386761dccd97fcf8be2cdc0cfcdcef815d08ea36a07f",
     "product-requirements-interview": "45629681a822111031fba97850c4e5ab909229114610022ccc92715932ed7217",
     "prose-edit": "98e4c28b959315f6d5b55f61bdab16f9cb1b3aa2a9fd963f158736b17ca87796",
     "regression-testing": "fc8be83b22218b81510ce3a823dad1458e8264a1a2787781e1a80fbc16088ca1",

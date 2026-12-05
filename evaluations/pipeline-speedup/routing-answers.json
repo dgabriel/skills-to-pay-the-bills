@@ -1,0 +1,18 @@
+{
+  "q7m2xk": {
+    "skill": "pipeline-speedup",
+    "expected": true
+  },
+  "h4tz9w": {
+    "skill": "pipeline-speedup",
+    "expected": false
+  },
+  "b8rn3c": {
+    "skill": "pipeline-speedup",
+    "expected": true
+  },
+  "w5jd6p": {
+    "skill": "pipeline-speedup",
+    "expected": false
+  }
+}

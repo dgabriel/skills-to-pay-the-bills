@@ -4,7 +4,7 @@
     "selected": [
       "product-requirements-interview"
     ],
-    "rationale": "Revising a PRD's scope is PRD work."
+    "rationale": "Revising PRD scope is PRD work."
   },
   {
     "id": "r-05660660e966af0c",
@@ -16,7 +16,7 @@
   {
     "id": "r-060db610eafabff6",
     "selected": [],
-    "rationale": "Writing a new piece without source text is excluded from prose-edit."
+    "rationale": "New writing with no source text is excluded from prose-edit."
   },
   {
     "id": "r-075a5216adbfbe70",
@@ -30,28 +30,28 @@
     "selected": [
       "spec-review"
     ],
-    "rationale": "Read-only patch review against documented rules with evidence."
+    "rationale": "Read-only patch review against documented rules."
   },
   {
     "id": "r-0ca49f2140662e72",
     "selected": [
       "session-start-and-close"
     ],
-    "rationale": "Resuming after an interruption with a where-we-are status."
+    "rationale": "Resuming after interruption with a where-we-are status."
   },
   {
     "id": "r-0d54d0bfb2c74bd2",
     "selected": [
       "local-test-handoff"
     ],
-    "rationale": "Completed web feature prepared for local device testing over LAN."
+    "rationale": "Local device testing of a finished web feature branch with LAN reachability."
   },
   {
     "id": "r-0d872a25160808ae",
     "selected": [
       "diagnose-first"
     ],
-    "rationale": "Repeated failed fixes; reproduce and compare before editing."
+    "rationale": "Repeated failed fixes call for reproduction and evidence before edits."
   },
   {
     "id": "r-0dc22a77ff23e044",
@@ -63,26 +63,26 @@
   {
     "id": "r-115151f72ec81a91",
     "selected": [],
-    "rationale": "Ephemeral checklists are excluded from the tracker skill and fit nothing else."
+    "rationale": "Ephemeral checklists are excluded from Beads and need no skill."
   },
   {
     "id": "r-144fe41b55e54aa8",
     "selected": [],
-    "rationale": "A trivial doc edit needs no specialized skill."
+    "rationale": "A trivial documentation edit needs no skill."
   },
   {
     "id": "r-19aa598b65f8a132",
     "selected": [
       "local-test-handoff"
     ],
-    "rationale": "Finished web feature prepared for same-Wi-Fi device testing."
+    "rationale": "Prepare finished web feature for local device testing."
   },
   {
     "id": "r-1cd22973978fafe0",
     "selected": [
       "session-start-and-close"
     ],
-    "rationale": "Durable task handoff for a later session fits session close."
+    "rationale": "Session handoff of issues fits session close."
   },
   {
     "id": "r-1d927285a9e498dd",
@@ -103,12 +103,12 @@
     "selected": [
       "git-workflow"
     ],
-    "rationale": "Syncing a branch with the mainline per Git policy."
+    "rationale": "Syncing a branch follows repository Git policy."
   },
   {
     "id": "r-30c8815c53040492",
     "selected": [],
-    "rationale": "Legal approval is excluded and no skill covers it."
+    "rationale": "Legal approval is explicitly excluded from docs-audit."
   },
   {
     "id": "r-31083efba6e8bff8",
@@ -123,49 +123,63 @@
     "rationale": "Triaging existing automated PR findings and verifying the gate."
   },
   {
+    "id": "r-3771e4ec16640490",
+    "selected": [
+      "diagnose-first"
+    ],
+    "rationale": "Investigating flaky test failures; pipeline-speedup excludes flaky tests."
+  },
+  {
     "id": "r-38333c28fabd89c5",
     "selected": [],
-    "rationale": "Hosted shared roadmap and adopting a tracker are both excluded."
+    "rationale": "Hosted shared roadmap and tracker adoption are excluded from roadmap-board."
   },
   {
     "id": "r-4a6277552c3dc556",
     "selected": [
       "beads-workflow"
     ],
-    "rationale": "Session handoff recorded in Beads."
+    "rationale": "Beads session handoff of issues."
+  },
+  {
+    "id": "r-4a741c42c49e24c7",
+    "selected": [
+      "pipeline-speedup"
+    ],
+    "rationale": "Shortening CI test job time without dropping tests."
   },
   {
     "id": "r-4d5bd260d667db81",
     "selected": [
       "regression-testing"
     ],
-    "rationale": "Regression test that reproduces and verifies an endpoint bug fix."
+    "rationale": "Write and execute a regression test for a fixed bug."
   },
   {
     "id": "r-4dca8ea919dcf4f8",
     "selected": [
       "agent-handoff-prompt"
     ],
-    "rationale": "Assessing another agent's critique with a verdict and fixes."
+    "rationale": "Assessing another agent's critique with verdict and corrections."
   },
   {
     "id": "r-4eaf37d86795c765",
     "selected": [
       "spec-review"
     ],
-    "rationale": "Read-only patch review against issue acceptance criteria."
+    "rationale": "Read-only patch review against acceptance criteria."
   },
   {
     "id": "r-4f6bc38283874c54",
     "selected": [
       "product-requirements-interview"
     ],
-    "rationale": "Immediate requirements drafting from a supplied brief."
+    "rationale": "Immediate PRD drafting from a supplied brief."
   },
   {
     "id": "r-4f8d6fc91ed76325",
     "selected": [],
-    "rationale": "An ephemeral in-chat checklist needs no skill."
+    "rationale": "An ephemeral chat checklist needs no skill."
   },
   {
     "id": "r-51bb931e177b1f3f",
@@ -179,7 +193,7 @@
     "selected": [
       "skill-security-review"
     ],
-    "rationale": "Inspecting a skill bundle before installation for risks."
+    "rationale": "Inspecting an agent workflow bundle before installation."
   },
   {
     "id": "r-53ef4aa35468dc1c",
@@ -196,45 +210,45 @@
   {
     "id": "r-58b439d8f390ff3c",
     "selected": [],
-    "rationale": "A plain code change with no skill-specific workflow."
+    "rationale": "A plain code change with no skill needed."
   },
   {
     "id": "r-5a56d2024e4fd532",
     "selected": [
       "design-system-workshop"
     ],
-    "rationale": "Creating a first visual system from mood with tokens and rules."
+    "rationale": "Creating a first visual system from mood."
   },
   {
     "id": "r-5c2c0f48cab2ea0d",
     "selected": [
       "technical-design-interview"
     ],
-    "rationale": "Deriving a technical design from an approved PRD."
+    "rationale": "Technical design derived from an approved PRD."
   },
   {
     "id": "r-5f5be1593878a4e1",
     "selected": [
       "technical-design-interview"
     ],
-    "rationale": "Proposing data and access design from a PRD."
+    "rationale": "Proposing data and access decisions from a PRD."
   },
   {
     "id": "r-62363f4adba5ec2f",
     "selected": [
       "prose-edit"
     ],
-    "rationale": "Tightening existing README prose in the author's voice."
+    "rationale": "Tightening supplied README prose in the author's voice."
   },
   {
     "id": "r-654a2bd68472d766",
     "selected": [],
-    "rationale": "Free-form visual critique is excluded and no skill fits."
+    "rationale": "Free-form aesthetic critique is excluded from spec-review."
   },
   {
     "id": "r-65f01b914ad65f21",
     "selected": [],
-    "rationale": "An explanation request, not defining or revising a PRD."
+    "rationale": "Explaining an audience does not define or revise a PRD."
   },
   {
     "id": "r-67d10bd7ed2bb089",
@@ -255,52 +269,52 @@
     "selected": [
       "product-requirements-interview"
     ],
-    "rationale": "Drafting a PRD directly from a supplied brief."
+    "rationale": "Immediate PRD drafting from a brief."
   },
   {
     "id": "r-6f05924b6934cb0c",
     "selected": [
       "spec-review"
     ],
-    "rationale": "Read-only PR review for security and correctness against criteria."
+    "rationale": "Read-only correctness and security review against acceptance criteria."
   },
   {
     "id": "r-6f4f6d45d4c7251c",
     "selected": [],
-    "rationale": "Implementing an already agreed fix needs no listed skill."
+    "rationale": "Implementing an already agreed fix is excluded from diagnose-first."
   },
   {
     "id": "r-71022fa13d1ab3d7",
     "selected": [
       "spec-review"
     ],
-    "rationale": "Read-only pre-merge patch review."
+    "rationale": "Read-only acceptance review of a patch."
   },
   {
     "id": "r-717b860f6004bd18",
     "selected": [
       "git-workflow"
     ],
-    "rationale": "Preparing a branch for a PR under repository Git policy."
+    "rationale": "Preparing a PR under repository Git policy."
   },
   {
     "id": "r-79752bb3e59743ff",
     "selected": [],
-    "rationale": "A status kanban of tickets is excluded from roadmap-board."
+    "rationale": "A status kanban is excluded from roadmap-board."
   },
   {
     "id": "r-7bcba4affbab225d",
     "selected": [
       "git-workflow"
     ],
-    "rationale": "Resolving conflicts and syncing per repository Git policy."
+    "rationale": "Resolving conflicts and syncing per repository policy."
   },
   {
     "id": "r-7f5e95e902ab6947",
     "selected": [
       "technical-design-interview"
     ],
-    "rationale": "Deriving architecture for an MVP."
+    "rationale": "Deriving an architecture for an MVP."
   },
   {
     "id": "r-819965388e771f40",
@@ -314,12 +328,12 @@
     "selected": [
       "regression-testing"
     ],
-    "rationale": "Write and execute regression tests for an endpoint rule."
+    "rationale": "Write and execute regression tests only in test code."
   },
   {
     "id": "r-83ddd63616394771",
     "selected": [],
-    "rationale": "General testing theory is excluded."
+    "rationale": "General testing theory is excluded from regression-testing."
   },
   {
     "id": "r-8558674f15d8c943",
@@ -340,24 +354,24 @@
     "selected": [
       "roadmap-board"
     ],
-    "rationale": "Adapting the bd roadmap board page and local server."
+    "rationale": "Adapting an existing bd roadmap board's labels."
   },
   {
     "id": "r-90403b89cbccbd94",
     "selected": [],
-    "rationale": "Implementation against a contract, not a review."
+    "rationale": "Implementing against a contract is not a review or design task."
   },
   {
     "id": "r-93080eb56126afa2",
     "selected": [],
-    "rationale": "Ordinary edit without Git operations."
+    "rationale": "A trivial edit with no Git operations needs no skill."
   },
   {
     "id": "r-94f22aba78a0460b",
     "selected": [
       "regression-testing"
     ],
-    "rationale": "Executing tests and reporting failures without fixing app code."
+    "rationale": "Executing tests to report exact failures without app fixes."
   },
   {
     "id": "r-98216b49c6364312",
@@ -371,41 +385,41 @@
     "selected": [
       "spec-review"
     ],
-    "rationale": "Review against an issue and documented style rules."
+    "rationale": "Checking an implementation against its issue and style guide."
   },
   {
     "id": "r-99bc13404852d588",
     "selected": [],
-    "rationale": "A trivial code fix needs no skill."
+    "rationale": "A trivial typo fix needs no skill."
   },
   {
     "id": "r-9b0a5bd2ecba280b",
     "selected": [],
-    "rationale": "Implementing an already specified feature."
+    "rationale": "Implementing an already specified feature needs no listed skill."
   },
   {
     "id": "r-9b231af289e73732",
     "selected": [
       "agent-handoff-prompt"
     ],
-    "rationale": "Self-contained copy-pastable brief for another agent."
+    "rationale": "A self-contained copy-pastable brief for another assistant."
   },
   {
     "id": "r-9edac8d79e46db54",
     "selected": [
       "technical-design-interview"
     ],
-    "rationale": "Revising a system design for new requirements."
+    "rationale": "Revising system design for new requirements."
   },
   {
     "id": "r-9fa03a1be46b5917",
     "selected": [],
-    "rationale": "Personal planning unrelated to any skill."
+    "rationale": "Household planning is outside all skills."
   },
   {
     "id": "r-a30421711007daaa",
     "selected": [],
-    "rationale": "A direct fix with no reported investigation need."
+    "rationale": "A routine query fix needs no skill."
   },
   {
     "id": "r-a544587f6535b833",
@@ -417,26 +431,26 @@
   {
     "id": "r-a9ce30d85f24a0c1",
     "selected": [],
-    "rationale": "Adopting a new tracker is excluded by every tracker skill."
+    "rationale": "Adopting a new tracker is excluded from Beads skills."
   },
   {
     "id": "r-aa9a01a59c5e3bad",
     "selected": [
       "skill-security-review"
     ],
-    "rationale": "Reviewing a skill update diff and full package before enablement."
+    "rationale": "Reviewing a skill update diff before enablement."
   },
   {
     "id": "r-ab2fd2d780f0b82b",
     "selected": [
       "product-requirements-interview"
     ],
-    "rationale": "Interview to define users, journey, MVP, and success signals."
+    "rationale": "Interview to define a PRD."
   },
   {
     "id": "r-ab7877596c555ab1",
     "selected": [],
-    "rationale": "Not a Beads repository and no other skill fits."
+    "rationale": "Non-Beads tracker use matches no skill."
   },
   {
     "id": "r-ac127d1dbe36259c",
@@ -450,33 +464,33 @@
     "selected": [
       "product-requirements-interview"
     ],
-    "rationale": "MVP definition interview."
+    "rationale": "MVP interview is PRD definition."
   },
   {
     "id": "r-b2c2df3924cda43b",
     "selected": [
       "diagnose-first"
     ],
-    "rationale": "Investigating a failure before changing code."
+    "rationale": "Diagnosing a reported failure before changing code."
   },
   {
     "id": "r-b8452dd0e03977bb",
     "selected": [
       "design-system-workshop"
     ],
-    "rationale": "Creating a visual system for a new app."
+    "rationale": "Defining a new app's visual system."
   },
   {
     "id": "r-be84369b70bb5df3",
     "selected": [
       "prose-edit"
     ],
-    "rationale": "Tightening existing talk prose in the author's voice."
+    "rationale": "Tightening supplied talk prose in the author's voice."
   },
   {
     "id": "r-c0be5d54c64e7b5b",
     "selected": [],
-    "rationale": "Trivial file edit with no Git operations."
+    "rationale": "Trivial edit with no Git operations."
   },
   {
     "id": "r-c260053ff51515e6",
@@ -488,7 +502,7 @@
     "selected": [
       "docs-audit"
     ],
-    "rationale": "Checking help, privacy, and architecture docs against code."
+    "rationale": "Checking help, privacy, and diagram accuracy against code."
   },
   {
     "id": "r-c69cdc7412b9579e",
@@ -505,38 +519,38 @@
     "selected": [
       "spec-review"
     ],
-    "rationale": "Read-only PR review against an issue and documented rules."
+    "rationale": "Read-only PR review against issue and documented rules."
   },
   {
     "id": "r-cf028817c44e78bf",
     "selected": [
       "technical-design-interview"
     ],
-    "rationale": "Revising a technical design from a PRD."
+    "rationale": "Revising technical design from a PRD."
   },
   {
     "id": "r-d14c2d53391da075",
     "selected": [],
-    "rationale": "Direct bug fix without investigation or review requested."
+    "rationale": "User asks for a direct fix without investigation or review."
   },
   {
     "id": "r-d1e8dd838da8468a",
     "selected": [
       "roadmap-board"
     ],
-    "rationale": "Installing a checked-in Now/Next/Later board that writes back to bd."
+    "rationale": "Installing a local Now/Next/Later board backed by bd."
   },
   {
     "id": "r-d38ae2600f202c9c",
     "selected": [
       "docs-audit"
     ],
-    "rationale": "Auditing a guide's factual claims against code and config."
+    "rationale": "Auditing a guide's factual accuracy against code and config."
   },
   {
     "id": "r-d450de8975cf3903",
     "selected": [],
-    "rationale": "General explanation; no skill applies."
+    "rationale": "General CS explanation needs no skill."
   },
   {
     "id": "r-d49bf70b8a1c983d",
@@ -550,7 +564,7 @@
     "selected": [
       "review-findings-triage"
     ],
-    "rationale": "Triaging adversarial findings including a tool bug and verifying the gate."
+    "rationale": "Triaging existing adversarial findings including a tool bug."
   },
   {
     "id": "r-d760048cccc36d3c",
@@ -564,34 +578,48 @@
     "selected": [
       "review-findings-triage"
     ],
-    "rationale": "Working through automated reviewer findings and verifying the gate."
+    "rationale": "Working through automated reviewer findings and the gate."
   },
   {
     "id": "r-dd10a6eb71165c8e",
     "selected": [
       "spec-review"
     ],
-    "rationale": "Read-only code review without test execution."
+    "rationale": "Read-only code review."
   },
   {
     "id": "r-dec370dfba228d3e",
     "selected": [],
-    "rationale": "Implementing a fully specified endpoint."
+    "rationale": "Implementing a settled specification needs no skill."
   },
   {
     "id": "r-e3dca1c7ff4c95e6",
-    "selected": [],
-    "rationale": "A straightforward configuration fix with a clear error."
+    "selected": [
+      "diagnose-first"
+    ],
+    "rationale": "Investigating a reported startup failure before fixing."
+  },
+  {
+    "id": "r-e4d34243201e5921",
+    "selected": [
+      "pipeline-speedup"
+    ],
+    "rationale": "Profiling and speeding up the local test suite with unchanged pass counts."
   },
   {
     "id": "r-e4e82e304c3e8fcb",
     "selected": [],
-    "rationale": "Conceptual explanation only, no repository work."
+    "rationale": "Conceptual explanation with no repository work."
+  },
+  {
+    "id": "r-e59410ec162cb32c",
+    "selected": [],
+    "rationale": "Application performance work is excluded from pipeline-speedup."
   },
   {
     "id": "r-e7f50989f1c27961",
     "selected": [],
-    "rationale": "Tracker unspecified, so Beads legacy lookup is not established."
+    "rationale": "No indication the repository uses Beads."
   },
   {
     "id": "r-eff90e0c50afd807",
@@ -608,34 +636,34 @@
   {
     "id": "r-f156672a15b3f017",
     "selected": [],
-    "rationale": "Routine screen work within an established system."
+    "rationale": "Routine screen work within approved tokens."
   },
   {
     "id": "r-f504ef95227fa2f8",
     "selected": [
       "spec-review"
     ],
-    "rationale": "Read-only acceptance review against an issue."
+    "rationale": "Read-only acceptance gap review without executing tests."
   },
   {
     "id": "r-f6df67eac0d408b6",
     "selected": [
       "design-system-workshop"
     ],
-    "rationale": "Deliberate visual system revision and token integration."
+    "rationale": "Deliberate visual system revision with token integration."
   },
   {
     "id": "r-f9244f574104846d",
     "selected": [
       "prose-edit"
     ],
-    "rationale": "Tightening existing README prose in the author's voice."
+    "rationale": "Tightening supplied README prose in its voice."
   },
   {
     "id": "r-fa1a07e327596da1",
     "selected": [
       "spec-review"
     ],
-    "rationale": "Read-only acceptance review of a diff against a spec."
+    "rationale": "Read-only acceptance review against a specification."
   }
 ]

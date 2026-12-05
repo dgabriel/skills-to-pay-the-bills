@@ -2,11 +2,11 @@
 
 ## Current status
 
-As of 2026-12-05, the library contains **16 skill packages**. Skills are independently selectable; project policy and explicit owner decisions override defaults. Current checks cover structure, portable references, recorded evidence, and executable fixtures, not universal behavioral effectiveness.
+As of 2026-12-05, the library contains **17 skill packages**. Skills are independently selectable; project policy and explicit owner decisions override defaults. Current checks cover structure, portable references, recorded evidence, and executable fixtures, not universal behavioral effectiveness.
 
 **Latest executed checks:** `python3 scripts/check_library.py` and `python3 scripts/replay_evaluations.py` pass. Replay scores saved decisions, checks recorded fingerprints/artifacts, and executes the earlier booking-test, contrast, and review-defect fixtures. Expected assertion failures demonstrate known fixture defects; they are not application passes. These replay commands do not generate agent responses or fresh routing decisions. The old history command forwards to the same full replay; it has no separate verification logic.
 
-**Current-description routing regression:** one fresh evaluator scored **99/101 target decisions** against sixteen frozen descriptions, with **4/4** new roadmap-board cases authored separately after freeze. All previous 97 cases and labels are unchanged. Current missed positives: bare issue handoff (beads-workflow target; session-start-and-close selected) and legacy-ID lookup (beads-workflow target; none selected), both accepted potential misses. The feature-verification case (regression-testing target) missed at 94/97 and passed in this single run. Previous canonical **94/97**, **91/93** and **89/93** trees remain preserved. Historical fresh scores **12/12**, **16/16**, **28/28** and older **32/35**, revised **35/35**, unchanged **35/35** remain separate. See [canonical evidence](evaluations/routing-regression/README.md).
+**Current-description routing regression:** one fresh evaluator scored **103/105 target decisions** against seventeen frozen descriptions, with **4/4** new pipeline-speedup cases authored separately after freeze. All previous 101 cases and labels are unchanged. Current missed positives: bare issue handoff (beads-workflow target; session-start-and-close selected) and legacy-ID lookup (beads-workflow target; none selected), both accepted potential misses. The feature-verification case (regression-testing target) missed at 94/97 and passed in the two later runs. Previous canonical **99/101**, **94/97**, **91/93** and **89/93** trees remain preserved. Historical fresh scores **12/12**, **16/16**, **28/28** and older **32/35**, revised **35/35**, unchanged **35/35** remain separate. See [canonical evidence](evaluations/routing-regression/README.md).
 
 **Retained paired evidence, reviewed statically:** triage and prose were actual text-generation runs on fictional inputs. Both conditions reached the same triage dispositions and preserved the prose facts; no quality gain was demonstrated. Assisted triage made identity/state accounting more explicit; prose was 51 baseline words versus 53 assisted words. No live review, dismissal, dashboard, network, or device workflow ran in those pairs.
 
@@ -15,6 +15,16 @@ As of 2026-12-05, the library contains **16 skill packages**. Skills are indepen
 ## History (newest first)
 
 The sections below retain the original results and pass-specific statements. “Current” inside an unchanged historical paragraph refers to that pass, not today's checkout.
+
+### Pipeline speedup (2026-12-05)
+
+Added an owner-requested extraction of a worked procedure from the same day's CI and test-suite speedup in a public source project (two decision records and their implementation, pinned in provenance). No source file is copied; the procedure generalizes the method, and two new read-only scripts are bundled under `scripts/`.
+
+**Executed:** `check_library.py` passes (17 packages); the host skill validator passes. `pytest_phases.py` ran on a real 1,885-test `--durations` report from the source project and reproduced the hand analysis (setup 48.9%, body 47.7%, teardown 3.5%; median setup 50 ms); it exits with a clear message on an empty report. `ci_step_times.py` ran against the source repository's real Actions history in both modes (medians over recent successful runs, with and without a branch filter containing slashes; and a single run attempt with skipped steps shown). Both scripts were compiled; the CI script was made compatible with Python versions before 3.10.
+
+**Security review (manual, full package):** the scripts only read: `pytest_phases.py` parses a local file; `ci_step_times.py` calls `gh api` GET endpoints through an argv list (no shell), URL-encodes the workflow and branch, and writes nothing. No network access other than through the user's authenticated `gh`, no dependency installation, no execution of repository code. The procedure requires owner decisions before skipping, deleting or selecting tests, keeps test-only changes out of production code, and documents cache-trust limits for secret-bearing CI jobs. Limits: static inspection plus the functional runs above; GitHub Actions only for the timing script; no run on another project.
+
+**Routing selection:** after the seventeen descriptions were frozen, a separate author wrote two positive and two negative cases and a different fresh evaluator scored the complete 105-case set with labels and prior results hidden: **103/105** overall, **4/4** new, and pipeline-speedup selected for none of the 101 earlier cases. The prior 99/101 tree is preserved as a snapshot. See [pipeline-speedup evidence](evaluations/pipeline-speedup/README.md).
 
 ### Roadmap board (2026-12-05)
 
