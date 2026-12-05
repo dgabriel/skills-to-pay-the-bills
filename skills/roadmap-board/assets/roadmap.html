@@ -144,7 +144,7 @@
 </head>
 <body>
 <header>
-  <h1>Roadmap</h1>
+  <h1><span id="project"></span>Roadmap</h1>
   <span class="state muted" id="state"><span class="dot" aria-hidden="true"></span><span id="state-text">Snapshot</span></span>
   <span class="spacer"></span>
   <input type="text" id="filter" placeholder="Filter cards and lists" aria-label="Filter by title or id">
@@ -517,6 +517,9 @@
       }));
     }
     $("#layout").classList.toggle("no-sidebar", !live && !(board.shipped || []).length);
+
+    $("#project").textContent = board.project ? `${board.project} · ` : "";
+    document.title = board.project ? `${board.project} · Roadmap` : "Roadmap";
 
     const stamp = board.as_of ? new Date(board.as_of).toLocaleString() : "unknown";
     $("#state").classList.toggle("live", live);
