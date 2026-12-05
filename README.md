@@ -77,6 +77,9 @@ Copy the **complete selected folder** from `skills/`, including `references/`, `
 | --- | --- | --- | --- |
 | Codex | `.agents/skills/<name>/` | `~/.agents/skills/<name>/` | `Use $git-workflow to prepare this branch.` |
 | Claude Code | `.claude/skills/<name>/` | `~/.claude/skills/<name>/` | `/git-workflow prepare this branch` |
+| Pi | `.agents/skills/<name>/` or `.pi/skills/<name>/` | `~/.agents/skills/<name>/` or `~/.pi/agent/skills/<name>/` | `/skill:git-workflow prepare this branch` |
+
+The `.agents/skills/` locations come from the Agent Skills specification, so Codex, Pi, and other spec-compatible hosts share them.
 
 For example, from this library checkout, copy one skill to **one** host location in your target project:
 
@@ -88,9 +91,13 @@ cp -R skills/git-workflow /path/to/my-app/.agents/skills/
 # Claude Code project installation
 mkdir -p /path/to/my-app/.claude/skills
 cp -R skills/git-workflow /path/to/my-app/.claude/skills/
+
+# Pi project installation (Pi also reads the Codex .agents/skills path above)
+mkdir -p /path/to/my-app/.pi/skills
+cp -R skills/git-workflow /path/to/my-app/.pi/skills/
 ```
 
-These examples assume no existing destination skill. Check before copying; updates should deliberately replace a copy after reviewing local changes. For personal installation, use the personal root in the table. Avoid duplicate scopes with the same skill name. If the new skill is absent, refresh discovery or restart the host. Codex CLI/IDE also provides `/skills` and a `$` picker; Claude Code exposes `/name`. See [official Codex skill documentation](https://learn.chatgpt.com/docs/build-skills) and [Claude Code skill documentation](https://code.claude.com/docs/en/skills) (checked 2026-10-17).
+These examples assume no existing destination skill. Check before copying; updates should deliberately replace a copy after reviewing local changes. For personal installation, use the personal root in the table. Avoid duplicate scopes with the same skill name. If the new skill is absent, refresh discovery or restart the host. Codex CLI/IDE also provides `/skills` and a `$` picker; Claude Code exposes `/name`; after editing skills in a Pi session, run `/reload`. See [official Codex skill documentation](https://learn.chatgpt.com/docs/build-skills), [Claude Code skill documentation](https://code.claude.com/docs/en/skills), and [Pi skill documentation](https://github.com/badlogic/pi-mono/blob/main/packages/coding-agent/docs/skills.md) (checked 2026-12-05).
 
 ```text
 # Codex
@@ -98,9 +105,12 @@ Use $technical-design-interview with docs/prd/prd.md; keep our existing stack.
 
 # Claude Code
 /technical-design-interview use docs/prd/prd.md; keep our existing stack.
+
+# Pi
+/skill:technical-design-interview use docs/prd/prd.md; keep our existing stack.
 ```
 
-Cloning this repo alone does not install skills. `agents/openai.yaml` is optional Codex UI metadata, not a requirement for the workflow; Claude Code uses the same `SKILL.md` and references. Both hosts can select relevant skills automatically from descriptions. The direct-file/copy-paste method above remains the fallback. No package installation is needed for the skill text; tools such as `bd`, Git, a test runner, and UI previews depend on the chosen workflow and target environment.
+Cloning this repo alone does not install skills. `agents/openai.yaml` is optional Codex UI metadata, not a requirement for the workflow; Claude Code and Pi use the same `SKILL.md` and references. All three hosts can select relevant skills automatically from descriptions. The direct-file/copy-paste method above remains the fallback. No package installation is needed for the skill text; tools such as `bd`, Git, a test runner, and UI previews depend on the chosen workflow and target environment.
 
 ## Ch-Check It Out: read before you install
 
