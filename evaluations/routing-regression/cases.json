@@ -297,6 +297,19 @@
     ]
   },
   {
+    "id": "r-38333c28fabd89c5",
+    "prompt": "Can you put together a Now, Next, Later roadmap for our team that we can host somewhere and share a link to with stakeholders? We don't really have an issue tracker set up yet, so pick one for us too.",
+    "target": "roadmap-board",
+    "expected": false,
+    "sources": [
+      {
+        "input": "evaluations/roadmap-board/routing-input.json",
+        "answers": "evaluations/roadmap-board/routing-answers.json",
+        "id": "w8ncr3"
+      }
+    ]
+  },
+  {
     "id": "r-4a6277552c3dc556",
     "prompt": "Prepare a Beads issue handoff for another session.",
     "target": "beads-workflow",
@@ -709,6 +722,19 @@
     ]
   },
   {
+    "id": "r-79752bb3e59743ff",
+    "prompt": "We track everything in bd already, but I want a kanban view of tickets grouped by status, like open, in progress and closed, so I can see what is stuck. Can you build that for me?",
+    "target": "roadmap-board",
+    "expected": false,
+    "sources": [
+      {
+        "input": "evaluations/roadmap-board/routing-input.json",
+        "answers": "evaluations/roadmap-board/routing-answers.json",
+        "id": "q7m2xk"
+      }
+    ]
+  },
+  {
     "id": "r-7bcba4affbab225d",
     "prompt": "My feature branch conflicts with the current integration branch. Determine how this repository expects branches to be synced, resolve the conflicts accordingly, and prepare the resulting changes for review.",
     "target": "git-workflow",
@@ -826,6 +852,19 @@
         "input": "evaluations/results/routing-input-current-existing.json",
         "answers": "evaluations/results/routing-answers-current-existing.json",
         "id": "route-11"
+      }
+    ]
+  },
+  {
+    "id": "r-8cf00d3bf20552b2",
+    "prompt": "I copied the bd roadmap board from another project into this repo but the labels it uses don't match ours. Can you adapt the HTML page and its little local server so editing or closing a card writes the right labels back to bd here?",
+    "target": "roadmap-board",
+    "expected": true,
+    "sources": [
+      {
+        "input": "evaluations/roadmap-board/routing-input.json",
+        "answers": "evaluations/roadmap-board/routing-answers.json",
+        "id": "e5pj1v"
       }
     ]
   },
@@ -1333,6 +1372,19 @@
         "input": "evaluations/results/routing-input-current-existing.json",
         "answers": "evaluations/results/routing-answers-current-existing.json",
         "id": "route-29"
+      }
+    ]
+  },
+  {
+    "id": "r-d1e8dd838da8468a",
+    "prompt": "Our repo tracks work in bd. I'd like a Now, Next, Later roadmap page checked into the repo that I can open locally and drag issues between columns, with the moves saved back to bd.",
+    "target": "roadmap-board",
+    "expected": true,
+    "sources": [
+      {
+        "input": "evaluations/roadmap-board/routing-input.json",
+        "answers": "evaluations/roadmap-board/routing-answers.json",
+        "id": "h4tz9b"
       }
     ]
   },

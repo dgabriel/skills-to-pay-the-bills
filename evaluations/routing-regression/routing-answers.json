@@ -75,6 +75,10 @@
     "skill": "skill-security-review",
     "expected": false
   },
+  "r-38333c28fabd89c5": {
+    "skill": "roadmap-board",
+    "expected": false
+  },
   "r-4a6277552c3dc556": {
     "skill": "beads-workflow",
     "expected": true
@@ -171,6 +175,10 @@
     "skill": "git-workflow",
     "expected": true
   },
+  "r-79752bb3e59743ff": {
+    "skill": "roadmap-board",
+    "expected": false
+  },
   "r-7bcba4affbab225d": {
     "skill": "git-workflow",
     "expected": true
@@ -197,6 +205,10 @@
   },
   "r-8c6e37f4ca887674": {
     "skill": "design-system-workshop",
+    "expected": true
+  },
+  "r-8cf00d3bf20552b2": {
+    "skill": "roadmap-board",
     "expected": true
   },
   "r-90403b89cbccbd94": {
@@ -314,6 +326,10 @@
   "r-d14c2d53391da075": {
     "skill": "spec-review",
     "expected": false
+  },
+  "r-d1e8dd838da8468a": {
+    "skill": "roadmap-board",
+    "expected": true
   },
   "r-d38ae2600f202c9c": {
     "skill": "docs-audit",

@@ -24,9 +24,10 @@ Opinionated, reusable workflows for planning, implementing, and checking softwar
 | [Diagnose First](skills/diagnose-first/SKILL.md) | Confirm and explain a reported problem before repair | Evidence-backed diagnosis and safe comparison plan |
 | [Docs Audit](skills/docs-audit/SKILL.md) | Compare documentation claims and coverage with actual behavior | Evidence-linked mismatches, missing docs, and requested diagrams |
 | [Agent Handoff Prompt](skills/agent-handoff-prompt/SKILL.md) | Write self-contained agent briefs or assess another agent’s output | Copy-pastable work order or evidence-backed verdict and fixes |
+| [Roadmap board](skills/roadmap-board/SKILL.md) | A visual Now/Next/Later roadmap over Beads issues, rearranged from a local page | `roadmap/roadmap.html` plus a sync/serve script; moves write back to bd labels |
 | [Skill security review](skills/skill-security-review/SKILL.md) | Inspect third-party skills and updates before adoption | Full-package risk findings, requested authority, and a bounded verdict |
 
-The library now includes fifteen skills; [rename notes](RENAMES.md) record identifier changes. The [source review](inventory/README.md) and [extraction ledger](inventory/extractions.md) explain which repeated procedures were extracted and what stays project-specific. Discovery material is not an instruction set to load into an agent.
+The library now includes sixteen skills; [rename notes](RENAMES.md) record identifier changes. The [source review](inventory/README.md) and [extraction ledger](inventory/extractions.md) explain which repeated procedures were extracted and what stays project-specific. Discovery material is not an instruction set to load into an agent.
 
 ## Two prompts to get started
 
@@ -162,6 +163,6 @@ Maintenance helpers:
 
 The `history-derived` checker group applies to the seven paraphrase-provenance skills because their Pattern evidence sections and description exclusions need enforcement. The seven source-extracted skills instead carry source-mapped rules and extraction/license records in their provenance; their absence from this group is deliberate. Original owner-requested skills use scoped checks without claiming session-history provenance.
 
-Current routing regression: the [canonical suite](evaluations/routing-regression/README.md) scores 94/97 target cases against all fifteen descriptions (including 4/4 new security-review selection cases), separate from historical fresh-case scores. Re-score the complete set with a fresh evaluator whenever a description changes.
+Current routing regression: the [canonical suite](evaluations/routing-regression/README.md) scores 99/101 target cases against all sixteen descriptions (including 4/4 new roadmap-board selection cases), separate from historical fresh-case scores. Re-score the complete set with a fresh evaluator whenever a description changes.
 
 [Security-review evidence](evaluations/skill-security-review/README.md) separates finite static package-review fixtures from selection scores. No package review is a guarantee against malicious behavior.

@@ -13,9 +13,11 @@
     "evaluations/follow-up-skills/routing-input.json": "sources/evaluations/follow-up-skills/routing-input.json",
     "evaluations/follow-up-skills/routing-answers.json": "sources/evaluations/follow-up-skills/routing-answers.json",
     "evaluations/skill-security-review/routing-input.json": "sources/evaluations/skill-security-review/routing-input.json",
-    "evaluations/skill-security-review/routing-answers.json": "sources/evaluations/skill-security-review/routing-answers.json"
+    "evaluations/skill-security-review/routing-answers.json": "sources/evaluations/skill-security-review/routing-answers.json",
+    "evaluations/roadmap-board/routing-input.json": "sources/evaluations/roadmap-board/routing-input.json",
+    "evaluations/roadmap-board/routing-answers.json": "sources/evaluations/roadmap-board/routing-answers.json"
   },
-  "retained_occurrences": 165,
-  "unique_target_cases": 97,
+  "retained_occurrences": 169,
+  "unique_target_cases": 101,
   "identity": "Exact request text, target skill, and expected boolean; reused occurrences retain every source mapping."
 }

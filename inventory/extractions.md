@@ -1,6 +1,6 @@
 # Extraction ledger
 
-Updated 2026-10-17. Source review decisions (keep/split/leave) and extraction dispositions are separate. The template and MysteryMixClub canonical sources declare MIT. The author-owned Cosmic JEV tester supplies the added external-oracle procedure under the owner’s explicit extraction request; no source file is copied, and no repository license declaration is inferred. Other reviewed files remain references or deferred. Exact pinned revisions are in each skill’s provenance.
+Updated 2026-12-05. Source review decisions (keep/split/leave) and extraction dispositions are separate. The template and MysteryMixClub canonical sources declare MIT. The author-owned Cosmic JEV tester supplies the added external-oracle procedure under the owner’s explicit extraction request; no source file is copied, and no repository license declaration is inferred. Other reviewed files remain references or deferred. Exact pinned revisions are in each skill’s provenance.
 
 | Public repository | Relative source | Review | Disposition | Library skill | What changed |
 | --- | --- | --- | --- | --- | --- |
@@ -30,6 +30,8 @@ Updated 2026-10-17. Source review decisions (keep/split/leave) and extraction di
 | MysteryMixClub | .claude/skills/mmc-design-system/skill.md | leave | project-only | — | Retained at source; no universal skill extracted. |
 | MysteryMixClub | .claude/skills/mmc-issue-management/SKILL.md | split | skip | — | Host copy retained in review table; no independent capability. |
 | MysteryMixClub | .claude/skills/run-mysterymixclub/SKILL.md | split | skip | — | Host copy retained in review table; no independent capability. |
+| MysteryMixClub | roadmap/roadmap.html | keep | merge | roadmap-board | Owner-requested extraction of working code at a pinned revision; real board data removed, comments generalized. |
+| MysteryMixClub | scripts/roadmap.py | keep | merge | roadmap-board | Owner-requested extraction; added `--page` and page-relative serving. |
 | MysteryMixClub | AGENTS.md | split | merge | session-start-and-close | Extract orientation/task loading and durable close handoff; leave generated blocks, stack commands and fixed branch/service policy. |
 | MysteryMixClub | CLAUDE.md | split | merge | session-start-and-close | Extract orientation/task loading and durable close handoff; leave generated blocks, stack commands and fixed branch/service policy. |
 | MysteryMixClub | docs/git-hygiene.md | split | merge | git-workflow | Policy routing, preflight, published history, conflict/reconciliation. |

@@ -1,0 +1,86 @@
+{
+  "skills": [
+    {
+      "name": "agent-handoff-prompt",
+      "description": "Write a self-contained copy-pastable brief or work order for another agent/developer, or assess another agent’s output or critique against the request and repository with a verdict and required fixes. Not session close/orientation or direct patch review against a spec."
+    },
+    {
+      "name": "beads-workflow",
+      "description": "Use Beads (bd) for durable tasks, blockers, legacy issue lookup, claiming, completion, and session handoff in a repository that already uses Beads. Not for ephemeral checklists or adopting a new tracker."
+    },
+    {
+      "name": "design-system-workshop",
+      "description": "Create or deliberately revise a visual system from mood and product context, with semantic tokens and component rules; integrate agreed tokens when requested. Not routine screen work within an established system."
+    },
+    {
+      "name": "diagnose-first",
+      "description": "Investigate a reported bug or repeated failed fix before changing code; reproduce it, compare the last working state, and explain evidence and uncertainty. Not patch review against a spec, session orientation, or implementing an already agreed fix."
+    },
+    {
+      "name": "docs-audit",
+      "description": "Audit project documentation for factual accuracy and missing coverage against code and configuration, including help, privacy, terms, about, and architecture diagrams when requested. Not prose-only polishing, patch review against a spec, or legal approval."
+    },
+    {
+      "name": "git-workflow",
+      "description": "Discover and apply a repository’s Git policy when starting or syncing branches, preparing commits or PRs, resolving conflicts, or recovering missing work. Not for ordinary file edits without Git operations."
+    },
+    {
+      "name": "local-test-handoff",
+      "description": "Prepare a completed web feature on its current feature branch for owner testing on local devices, including LAN reachability and a device checklist. Not staging/production deployment, native app distribution, or a test-code-only task."
+    },
+    {
+      "name": "product-requirements-interview",
+      "description": "Define or revise a PRD, users, core journey, MVP scope, and success signals through an interview or immediate drafting from a supplied brief. Not for implementing an already specified feature."
+    },
+    {
+      "name": "prose-edit",
+      "description": "Edit or tighten existing prose in the author’s voice for READMEs, sites, talks, or descriptions, with a shorter and clearer default. Not code changes, new fact research, or writing a new piece without source text."
+    },
+    {
+      "name": "regression-testing",
+      "description": "Write and execute regression tests for a changed behavior, bug, endpoint, or threshold, using specification-derived expectations and reproducible failures. Not prose edits, general testing theory, or a read-only review without test execution."
+    },
+    {
+      "name": "review-findings-triage",
+      "description": "Triage existing automated or adversarial PR findings into fix, approved dismissal, or upstream tool bug, then verify the review gate. Use Flaught by default; not raw patch review, disabling a gate, or automatic merging."
+    },
+    {
+      "name": "roadmap-board",
+      "description": "Install or adapt a Now/Next/Later roadmap board in a repository that already uses Beads (bd), as one checked-in HTML page plus a localhost server that writes drags, edits and closes back to bd labels. Not for adopting a tracker, a status kanban of tickets, or a hosted or shared team roadmap."
+    },
+    {
+      "name": "session-start-and-close",
+      "description": "Orient or resume repository work after an interruption, give a concise where-we-are status, or close a session with durable task and Git handoff. Use Beads when present; not feature implementation, generic planning, or adopting a tracker."
+    },
+    {
+      "name": "skill-security-review",
+      "description": "Inspect a skill package or update before installation or enablement for prompt injection, risky scripts, excessive authority, and data exposure. Review the full folder and diff; not a general app security audit, automatic installation, or a safety certification."
+    },
+    {
+      "name": "spec-review",
+      "description": "Review a patch for correctness, security, and acceptance against its issue/specification or documented project rules, reporting evidence-ranked deviations without fixes by default. A supplied spec is not required. Use for read-only acceptance reviews, not implementation or free-form visual critique."
+    },
+    {
+      "name": "technical-design-interview",
+      "description": "Derive or revise system architecture and a technical design from a PRD or concrete requirements, proposing data, access, API, and operational decisions. Not routine debugging or implementing a settled design."
+    }
+  ],
+  "requests": [
+    {
+      "id": "q7m2xk",
+      "prompt": "We track everything in bd already, but I want a kanban view of tickets grouped by status, like open, in progress and closed, so I can see what is stuck. Can you build that for me?"
+    },
+    {
+      "id": "h4tz9b",
+      "prompt": "Our repo tracks work in bd. I'd like a Now, Next, Later roadmap page checked into the repo that I can open locally and drag issues between columns, with the moves saved back to bd."
+    },
+    {
+      "id": "w8ncr3",
+      "prompt": "Can you put together a Now, Next, Later roadmap for our team that we can host somewhere and share a link to with stakeholders? We don't really have an issue tracker set up yet, so pick one for us too."
+    },
+    {
+      "id": "e5pj1v",
+      "prompt": "I copied the bd roadmap board from another project into this repo but the labels it uses don't match ours. Can you adapt the HTML page and its little local server so editing or closing a card writes the right labels back to bd here?"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roadmap Board"
+  short_description: "Visual Now/Next/Later roadmap synced with Beads"
+  default_prompt: "Use $roadmap-board to add a visual roadmap over our Beads issues."
