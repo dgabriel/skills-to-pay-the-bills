@@ -27,6 +27,8 @@ Opinionated, reusable workflows for planning, implementing, and checking softwar
 | [Roadmap board](skills/roadmap-board/SKILL.md) | A visual Now/Next/Later roadmap over Beads issues, rearranged from a local page | `roadmap/roadmap.html` plus a sync/serve script; moves write back to bd labels |
 | [Skill security review](skills/skill-security-review/SKILL.md) | Inspect third-party skills and updates before adoption | Full-package risk findings, requested authority, and a bounded verdict |
 
+Each skill above has a ready-to-paste install prompt in [prompts/install-skill.md](prompts/install-skill.md), with its dependencies stated inline.
+
 The library now includes sixteen skills; [rename notes](RENAMES.md) record identifier changes. The [source review](inventory/README.md) and [extraction ledger](inventory/extractions.md) explain which repeated procedures were extracted and what stays project-specific. Discovery material is not an instruction set to load into an agent.
 
 ## Two prompts to get started
