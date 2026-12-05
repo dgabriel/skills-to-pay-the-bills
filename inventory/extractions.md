@@ -30,6 +30,8 @@ Updated 2026-12-05. Source review decisions (keep/split/leave) and extraction di
 | MysteryMixClub | .claude/skills/mmc-design-system/skill.md | leave | project-only | — | Retained at source; no universal skill extracted. |
 | MysteryMixClub | .claude/skills/mmc-issue-management/SKILL.md | split | skip | — | Host copy retained in review table; no independent capability. |
 | MysteryMixClub | .claude/skills/run-mysterymixclub/SKILL.md | split | skip | — | Host copy retained in review table; no independent capability. |
+| MysteryMixClub | docs/adr/0041-reuse-test-apps-and-run-backend-tests-in-parallel.md | keep | merge | pipeline-speedup | Owner-requested extraction of a worked procedure; generalized to a method, no file copied. |
+| MysteryMixClub | docs/adr/0042-cache-ci-dependencies-and-poll-postgres-health-faster.md | keep | merge | pipeline-speedup | Cache, health-poll and measurement-noise rules generalized; new read-only timing scripts written for the package. |
 | MysteryMixClub | roadmap/roadmap.html | keep | merge | roadmap-board | Owner-requested extraction of working code at a pinned revision; real board data removed, comments generalized. |
 | MysteryMixClub | scripts/roadmap.py | keep | merge | roadmap-board | Owner-requested extraction; added `--page` and page-relative serving. |
 | MysteryMixClub | AGENTS.md | split | merge | session-start-and-close | Extract orientation/task loading and durable close handoff; leave generated blocks, stack commands and fixed branch/service policy. |

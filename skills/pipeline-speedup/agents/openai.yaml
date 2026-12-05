@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pipeline Speedup"
+  short_description: "Cut CI and test time without testing less"
+  default_prompt: "Use $pipeline-speedup to find out why CI takes four minutes and cut it without dropping tests."
