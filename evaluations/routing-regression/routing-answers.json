@@ -75,12 +75,20 @@
     "skill": "skill-security-review",
     "expected": false
   },
+  "r-3771e4ec16640490": {
+    "skill": "pipeline-speedup",
+    "expected": false
+  },
   "r-38333c28fabd89c5": {
     "skill": "roadmap-board",
     "expected": false
   },
   "r-4a6277552c3dc556": {
     "skill": "beads-workflow",
+    "expected": true
+  },
+  "r-4a741c42c49e24c7": {
+    "skill": "pipeline-speedup",
     "expected": true
   },
   "r-4d5bd260d667db81": {
@@ -367,8 +375,16 @@
     "skill": "technical-design-interview",
     "expected": false
   },
+  "r-e4d34243201e5921": {
+    "skill": "pipeline-speedup",
+    "expected": true
+  },
   "r-e4e82e304c3e8fcb": {
     "skill": "review-findings-triage",
+    "expected": false
+  },
+  "r-e59410ec162cb32c": {
+    "skill": "pipeline-speedup",
     "expected": false
   },
   "r-e7f50989f1c27961": {

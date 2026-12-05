@@ -297,6 +297,19 @@
     ]
   },
   {
+    "id": "r-3771e4ec16640490",
+    "prompt": "A couple of integration tests in our CI keep failing randomly, maybe one run in five, and it is slowing everyone down with reruns. Can you track down why they are flaky and fix them?",
+    "target": "pipeline-speedup",
+    "expected": false,
+    "sources": [
+      {
+        "input": "evaluations/pipeline-speedup/routing-input.json",
+        "answers": "evaluations/pipeline-speedup/routing-answers.json",
+        "id": "h4tz9w"
+      }
+    ]
+  },
+  {
     "id": "r-38333c28fabd89c5",
     "prompt": "Can you put together a Now, Next, Later roadmap for our team that we can host somewhere and share a link to with stakeholders? We don't really have an issue tracker set up yet, so pick one for us too.",
     "target": "roadmap-board",
@@ -324,6 +337,19 @@
         "input": "evaluations/results/routing-input-current-existing.json",
         "answers": "evaluations/results/routing-answers-current-existing.json",
         "id": "route-23"
+      }
+    ]
+  },
+  {
+    "id": "r-4a741c42c49e24c7",
+    "prompt": "Our pull request checks now take about 25 minutes and most of that seems to be the backend test job. Can you figure out where the time actually goes and cut it down without dropping any tests or losing coverage?",
+    "target": "pipeline-speedup",
+    "expected": true,
+    "sources": [
+      {
+        "input": "evaluations/pipeline-speedup/routing-input.json",
+        "answers": "evaluations/pipeline-speedup/routing-answers.json",
+        "id": "q7m2xk"
       }
     ]
   },
@@ -1526,6 +1552,19 @@
     ]
   },
   {
+    "id": "r-e4d34243201e5921",
+    "prompt": "Running the test suite locally takes forever because every test seems to rebuild the database and app from scratch. Could you profile it and speed things up, maybe by sharing the setup or running tests in parallel, while making sure the same number of tests still pass?",
+    "target": "pipeline-speedup",
+    "expected": true,
+    "sources": [
+      {
+        "input": "evaluations/pipeline-speedup/routing-input.json",
+        "answers": "evaluations/pipeline-speedup/routing-answers.json",
+        "id": "b8rn3c"
+      }
+    ]
+  },
+  {
     "id": "r-e4e82e304c3e8fcb",
     "prompt": "Explain what a required pull-request review gate is and why a team might use one. I only want a conceptual explanation; do not inspect or change a repository.",
     "target": "review-findings-triage",
@@ -1535,6 +1574,19 @@
         "input": "evaluations/history-skills/routing-input.json",
         "answers": "evaluations/history-skills/routing-answers.json",
         "id": "review-negative-2"
+      }
+    ]
+  },
+  {
+    "id": "r-e59410ec162cb32c",
+    "prompt": "The search endpoint in our app has gotten really slow, around three seconds per request under normal load. Can you profile the request path and make it faster?",
+    "target": "pipeline-speedup",
+    "expected": false,
+    "sources": [
+      {
+        "input": "evaluations/pipeline-speedup/routing-input.json",
+        "answers": "evaluations/pipeline-speedup/routing-answers.json",
+        "id": "w5jd6p"
       }
     ]
   },

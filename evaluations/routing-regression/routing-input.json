@@ -29,6 +29,10 @@
       "description": "Prepare a completed web feature on its current feature branch for owner testing on local devices, including LAN reachability and a device checklist. Not staging/production deployment, native app distribution, or a test-code-only task."
     },
     {
+      "name": "pipeline-speedup",
+      "description": "Measure and shorten a project's CI and local test pipeline without testing less, by finding the job and steps that set the wall time, profiling the suite by phase, and applying the lowest-risk fix first (reuse expensive per-test setup, parallelize with isolated resources, cache dependencies), with pass counts and coverage proven unchanged. Not for fixing failing or flaky tests, skipping or deleting tests to save time, or application performance work."
+    },
+    {
       "name": "product-requirements-interview",
       "description": "Define or revise a PRD, users, core journey, MVP scope, and success signals through an interview or immediate drafting from a supplied brief. Not for implementing an already specified feature."
     },
@@ -143,12 +147,20 @@
       "prompt": "Our automated pull request checker flagged possible secret leakage in a logging change and two authorization issues. Triage these existing findings against the code: identify which need fixes, which can be dismissed with evidence, and whether any indicate a checker bug. Then verify the review gate; don't disable it or merge the change."
     },
     {
+      "id": "r-3771e4ec16640490",
+      "prompt": "A couple of integration tests in our CI keep failing randomly, maybe one run in five, and it is slowing everyone down with reruns. Can you track down why they are flaky and fix them?"
+    },
+    {
       "id": "r-38333c28fabd89c5",
       "prompt": "Can you put together a Now, Next, Later roadmap for our team that we can host somewhere and share a link to with stakeholders? We don't really have an issue tracker set up yet, so pick one for us too."
     },
     {
       "id": "r-4a6277552c3dc556",
       "prompt": "Prepare a Beads issue handoff for another session."
+    },
+    {
+      "id": "r-4a741c42c49e24c7",
+      "prompt": "Our pull request checks now take about 25 minutes and most of that seems to be the backend test job. Can you figure out where the time actually goes and cut it down without dropping any tests or losing coverage?"
     },
     {
       "id": "r-4d5bd260d667db81",
@@ -435,8 +447,16 @@
       "prompt": "Our service crashes on startup with this missing environment variable error. Find the configuration mistake and fix it; no architecture change is needed."
     },
     {
+      "id": "r-e4d34243201e5921",
+      "prompt": "Running the test suite locally takes forever because every test seems to rebuild the database and app from scratch. Could you profile it and speed things up, maybe by sharing the setup or running tests in parallel, while making sure the same number of tests still pass?"
+    },
+    {
       "id": "r-e4e82e304c3e8fcb",
       "prompt": "Explain what a required pull-request review gate is and why a team might use one. I only want a conceptual explanation; do not inspect or change a repository."
+    },
+    {
+      "id": "r-e59410ec162cb32c",
+      "prompt": "The search endpoint in our app has gotten really slow, around three seconds per request under normal load. Can you profile the request path and make it faster?"
     },
     {
       "id": "r-e7f50989f1c27961",

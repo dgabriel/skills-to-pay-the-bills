@@ -1,0 +1,26 @@
+[
+  {
+    "id": "q7m2xk",
+    "target": "pipeline-speedup",
+    "expected": true,
+    "prompt": "Our pull request checks now take about 25 minutes and most of that seems to be the backend test job. Can you figure out where the time actually goes and cut it down without dropping any tests or losing coverage?"
+  },
+  {
+    "id": "h4tz9w",
+    "target": "pipeline-speedup",
+    "expected": false,
+    "prompt": "A couple of integration tests in our CI keep failing randomly, maybe one run in five, and it is slowing everyone down with reruns. Can you track down why they are flaky and fix them?"
+  },
+  {
+    "id": "b8rn3c",
+    "target": "pipeline-speedup",
+    "expected": true,
+    "prompt": "Running the test suite locally takes forever because every test seems to rebuild the database and app from scratch. Could you profile it and speed things up, maybe by sharing the setup or running tests in parallel, while making sure the same number of tests still pass?"
+  },
+  {
+    "id": "w5jd6p",
+    "target": "pipeline-speedup",
+    "expected": false,
+    "prompt": "The search endpoint in our app has gotten really slow, around three seconds per request under normal load. Can you profile the request path and make it faster?"
+  }
+]

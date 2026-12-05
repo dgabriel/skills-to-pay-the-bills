@@ -20,6 +20,7 @@ Opinionated, reusable workflows for planning, implementing, and checking softwar
 | [Review findings triage](skills/review-findings-triage/SKILL.md) | Resolving existing automated/adversarial findings | Owner decision table, tracked dispositions, verified gate/report or explicit blockers |
 | [Session start and close](skills/session-start-and-close/SKILL.md) | Orientation, interrupted-work recovery, and durable handoffs | Brief state/next-step report and tracker-backed follow-ups |
 | [Local test handoff](skills/local-test-handoff/SKILL.md) | Making feature-branch web work testable on local devices | Verified running revision, device URL, dev access, pass/fail checklist |
+| [Pipeline speedup](skills/pipeline-speedup/SKILL.md) | Making CI and the local test gate faster without running fewer tests | Measured before/after per job and step, same pass count and coverage, a recorded decision |
 | [Prose edit](skills/prose-edit/SKILL.md) | Tightening existing copy in the author’s voice | Edited text with facts preserved |
 | [Diagnose First](skills/diagnose-first/SKILL.md) | Confirm and explain a reported problem before repair | Evidence-backed diagnosis and safe comparison plan |
 | [Docs Audit](skills/docs-audit/SKILL.md) | Compare documentation claims and coverage with actual behavior | Evidence-linked mismatches, missing docs, and requested diagrams |
@@ -29,7 +30,7 @@ Opinionated, reusable workflows for planning, implementing, and checking softwar
 
 Each skill above has a ready-to-paste install prompt in [prompts/install-skill.md](prompts/install-skill.md), with its dependencies stated inline.
 
-The library now includes sixteen skills; [rename notes](RENAMES.md) record identifier changes. The [source review](inventory/README.md) and [extraction ledger](inventory/extractions.md) explain which repeated procedures were extracted and what stays project-specific. Discovery material is not an instruction set to load into an agent.
+The library now includes seventeen skills; [rename notes](RENAMES.md) record identifier changes. The [source review](inventory/README.md) and [extraction ledger](inventory/extractions.md) explain which repeated procedures were extracted and what stays project-specific. Discovery material is not an instruction set to load into an agent.
 
 ## Two prompts to get started
 
@@ -177,6 +178,6 @@ Maintenance helpers:
 
 The `history-derived` checker group applies to the seven paraphrase-provenance skills because their Pattern evidence sections and description exclusions need enforcement. The seven source-extracted skills instead carry source-mapped rules and extraction/license records in their provenance; their absence from this group is deliberate. Original owner-requested skills use scoped checks without claiming session-history provenance.
 
-Current routing regression: the [canonical suite](evaluations/routing-regression/README.md) scores 99/101 target cases against all sixteen descriptions (including 4/4 new roadmap-board selection cases), separate from historical fresh-case scores. Re-score the complete set with a fresh evaluator whenever a description changes.
+Current routing regression: the [canonical suite](evaluations/routing-regression/README.md) scores 103/105 target cases against all seventeen descriptions (including 4/4 new pipeline-speedup selection cases), separate from historical fresh-case scores. Re-score the complete set with a fresh evaluator whenever a description changes.
 
 [Security-review evidence](evaluations/skill-security-review/README.md) separates finite static package-review fixtures from selection scores. No package review is a guarantee against malicious behavior.

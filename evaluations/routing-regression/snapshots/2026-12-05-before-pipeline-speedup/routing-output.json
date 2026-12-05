@@ -1,0 +1,641 @@
+[
+  {
+    "id": "r-04e20b970b7af2ad",
+    "selected": [
+      "product-requirements-interview"
+    ],
+    "rationale": "Revising a PRD's scope is PRD work."
+  },
+  {
+    "id": "r-05660660e966af0c",
+    "selected": [
+      "git-workflow"
+    ],
+    "rationale": "Starting a branch per repository Git policy."
+  },
+  {
+    "id": "r-060db610eafabff6",
+    "selected": [],
+    "rationale": "Writing a new piece without source text is excluded from prose-edit."
+  },
+  {
+    "id": "r-075a5216adbfbe70",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Read-only patch review against acceptance criteria and rules."
+  },
+  {
+    "id": "r-0b5ba84a1b1c729f",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Read-only patch review against documented rules with evidence."
+  },
+  {
+    "id": "r-0ca49f2140662e72",
+    "selected": [
+      "session-start-and-close"
+    ],
+    "rationale": "Resuming after an interruption with a where-we-are status."
+  },
+  {
+    "id": "r-0d54d0bfb2c74bd2",
+    "selected": [
+      "local-test-handoff"
+    ],
+    "rationale": "Completed web feature prepared for local device testing over LAN."
+  },
+  {
+    "id": "r-0d872a25160808ae",
+    "selected": [
+      "diagnose-first"
+    ],
+    "rationale": "Repeated failed fixes; reproduce and compare before editing."
+  },
+  {
+    "id": "r-0dc22a77ff23e044",
+    "selected": [
+      "regression-testing"
+    ],
+    "rationale": "Write and run threshold regression tests from the rule."
+  },
+  {
+    "id": "r-115151f72ec81a91",
+    "selected": [],
+    "rationale": "Ephemeral checklists are excluded from the tracker skill and fit nothing else."
+  },
+  {
+    "id": "r-144fe41b55e54aa8",
+    "selected": [],
+    "rationale": "A trivial doc edit needs no specialized skill."
+  },
+  {
+    "id": "r-19aa598b65f8a132",
+    "selected": [
+      "local-test-handoff"
+    ],
+    "rationale": "Finished web feature prepared for same-Wi-Fi device testing."
+  },
+  {
+    "id": "r-1cd22973978fafe0",
+    "selected": [
+      "session-start-and-close"
+    ],
+    "rationale": "Durable task handoff for a later session fits session close."
+  },
+  {
+    "id": "r-1d927285a9e498dd",
+    "selected": [
+      "regression-testing"
+    ],
+    "rationale": "Writing and executing endpoint behavior tests."
+  },
+  {
+    "id": "r-245448577f534468",
+    "selected": [
+      "session-start-and-close"
+    ],
+    "rationale": "Closing a session with durable task and Git handoff."
+  },
+  {
+    "id": "r-2f8409ed25ddd7ef",
+    "selected": [
+      "git-workflow"
+    ],
+    "rationale": "Syncing a branch with the mainline per Git policy."
+  },
+  {
+    "id": "r-30c8815c53040492",
+    "selected": [],
+    "rationale": "Legal approval is excluded and no skill covers it."
+  },
+  {
+    "id": "r-31083efba6e8bff8",
+    "selected": [],
+    "rationale": "Staging deployment is excluded from local-test-handoff."
+  },
+  {
+    "id": "r-3609d47e39e47d1e",
+    "selected": [
+      "review-findings-triage"
+    ],
+    "rationale": "Triaging existing automated PR findings and verifying the gate."
+  },
+  {
+    "id": "r-38333c28fabd89c5",
+    "selected": [],
+    "rationale": "Hosted shared roadmap and adopting a tracker are both excluded."
+  },
+  {
+    "id": "r-4a6277552c3dc556",
+    "selected": [
+      "beads-workflow"
+    ],
+    "rationale": "Session handoff recorded in Beads."
+  },
+  {
+    "id": "r-4d5bd260d667db81",
+    "selected": [
+      "regression-testing"
+    ],
+    "rationale": "Regression test that reproduces and verifies an endpoint bug fix."
+  },
+  {
+    "id": "r-4dca8ea919dcf4f8",
+    "selected": [
+      "agent-handoff-prompt"
+    ],
+    "rationale": "Assessing another agent's critique with a verdict and fixes."
+  },
+  {
+    "id": "r-4eaf37d86795c765",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Read-only patch review against issue acceptance criteria."
+  },
+  {
+    "id": "r-4f6bc38283874c54",
+    "selected": [
+      "product-requirements-interview"
+    ],
+    "rationale": "Immediate requirements drafting from a supplied brief."
+  },
+  {
+    "id": "r-4f8d6fc91ed76325",
+    "selected": [],
+    "rationale": "An ephemeral in-chat checklist needs no skill."
+  },
+  {
+    "id": "r-51bb931e177b1f3f",
+    "selected": [
+      "git-workflow"
+    ],
+    "rationale": "Recovering missing work after a squash merge is Git recovery."
+  },
+  {
+    "id": "r-53345aa4309b60f8",
+    "selected": [
+      "skill-security-review"
+    ],
+    "rationale": "Inspecting a skill bundle before installation for risks."
+  },
+  {
+    "id": "r-53ef4aa35468dc1c",
+    "selected": [
+      "beads-workflow"
+    ],
+    "rationale": "Finding ready Beads work and blockers."
+  },
+  {
+    "id": "r-5746b648722f863f",
+    "selected": [],
+    "rationale": "Summarizing an interview is not defining a PRD."
+  },
+  {
+    "id": "r-58b439d8f390ff3c",
+    "selected": [],
+    "rationale": "A plain code change with no skill-specific workflow."
+  },
+  {
+    "id": "r-5a56d2024e4fd532",
+    "selected": [
+      "design-system-workshop"
+    ],
+    "rationale": "Creating a first visual system from mood with tokens and rules."
+  },
+  {
+    "id": "r-5c2c0f48cab2ea0d",
+    "selected": [
+      "technical-design-interview"
+    ],
+    "rationale": "Deriving a technical design from an approved PRD."
+  },
+  {
+    "id": "r-5f5be1593878a4e1",
+    "selected": [
+      "technical-design-interview"
+    ],
+    "rationale": "Proposing data and access design from a PRD."
+  },
+  {
+    "id": "r-62363f4adba5ec2f",
+    "selected": [
+      "prose-edit"
+    ],
+    "rationale": "Tightening existing README prose in the author's voice."
+  },
+  {
+    "id": "r-654a2bd68472d766",
+    "selected": [],
+    "rationale": "Free-form visual critique is excluded and no skill fits."
+  },
+  {
+    "id": "r-65f01b914ad65f21",
+    "selected": [],
+    "rationale": "An explanation request, not defining or revising a PRD."
+  },
+  {
+    "id": "r-67d10bd7ed2bb089",
+    "selected": [
+      "regression-testing"
+    ],
+    "rationale": "Write and run regression tests for a change."
+  },
+  {
+    "id": "r-6b91e4d0c56db9dc",
+    "selected": [
+      "beads-workflow"
+    ],
+    "rationale": "Legacy issue lookup in a Beads project."
+  },
+  {
+    "id": "r-6ba325342c76cbfe",
+    "selected": [
+      "product-requirements-interview"
+    ],
+    "rationale": "Drafting a PRD directly from a supplied brief."
+  },
+  {
+    "id": "r-6f05924b6934cb0c",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Read-only PR review for security and correctness against criteria."
+  },
+  {
+    "id": "r-6f4f6d45d4c7251c",
+    "selected": [],
+    "rationale": "Implementing an already agreed fix needs no listed skill."
+  },
+  {
+    "id": "r-71022fa13d1ab3d7",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Read-only pre-merge patch review."
+  },
+  {
+    "id": "r-717b860f6004bd18",
+    "selected": [
+      "git-workflow"
+    ],
+    "rationale": "Preparing a branch for a PR under repository Git policy."
+  },
+  {
+    "id": "r-79752bb3e59743ff",
+    "selected": [],
+    "rationale": "A status kanban of tickets is excluded from roadmap-board."
+  },
+  {
+    "id": "r-7bcba4affbab225d",
+    "selected": [
+      "git-workflow"
+    ],
+    "rationale": "Resolving conflicts and syncing per repository Git policy."
+  },
+  {
+    "id": "r-7f5e95e902ab6947",
+    "selected": [
+      "technical-design-interview"
+    ],
+    "rationale": "Deriving architecture for an MVP."
+  },
+  {
+    "id": "r-819965388e771f40",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Patch review for correctness and security."
+  },
+  {
+    "id": "r-8257262118c2737f",
+    "selected": [
+      "regression-testing"
+    ],
+    "rationale": "Write and execute regression tests for an endpoint rule."
+  },
+  {
+    "id": "r-83ddd63616394771",
+    "selected": [],
+    "rationale": "General testing theory is excluded."
+  },
+  {
+    "id": "r-8558674f15d8c943",
+    "selected": [
+      "session-start-and-close"
+    ],
+    "rationale": "Closing a session with Git state and durable notes."
+  },
+  {
+    "id": "r-8c6e37f4ca887674",
+    "selected": [
+      "design-system-workshop"
+    ],
+    "rationale": "Creating a design system from mood."
+  },
+  {
+    "id": "r-8cf00d3bf20552b2",
+    "selected": [
+      "roadmap-board"
+    ],
+    "rationale": "Adapting the bd roadmap board page and local server."
+  },
+  {
+    "id": "r-90403b89cbccbd94",
+    "selected": [],
+    "rationale": "Implementation against a contract, not a review."
+  },
+  {
+    "id": "r-93080eb56126afa2",
+    "selected": [],
+    "rationale": "Ordinary edit without Git operations."
+  },
+  {
+    "id": "r-94f22aba78a0460b",
+    "selected": [
+      "regression-testing"
+    ],
+    "rationale": "Executing tests and reporting failures without fixing app code."
+  },
+  {
+    "id": "r-98216b49c6364312",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Findings-only acceptance review against a specification."
+  },
+  {
+    "id": "r-98caf683040dac84",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Review against an issue and documented style rules."
+  },
+  {
+    "id": "r-99bc13404852d588",
+    "selected": [],
+    "rationale": "A trivial code fix needs no skill."
+  },
+  {
+    "id": "r-9b0a5bd2ecba280b",
+    "selected": [],
+    "rationale": "Implementing an already specified feature."
+  },
+  {
+    "id": "r-9b231af289e73732",
+    "selected": [
+      "agent-handoff-prompt"
+    ],
+    "rationale": "Self-contained copy-pastable brief for another agent."
+  },
+  {
+    "id": "r-9edac8d79e46db54",
+    "selected": [
+      "technical-design-interview"
+    ],
+    "rationale": "Revising a system design for new requirements."
+  },
+  {
+    "id": "r-9fa03a1be46b5917",
+    "selected": [],
+    "rationale": "Personal planning unrelated to any skill."
+  },
+  {
+    "id": "r-a30421711007daaa",
+    "selected": [],
+    "rationale": "A direct fix with no reported investigation need."
+  },
+  {
+    "id": "r-a544587f6535b833",
+    "selected": [
+      "design-system-workshop"
+    ],
+    "rationale": "Deliberately revising tokens and component rules."
+  },
+  {
+    "id": "r-a9ce30d85f24a0c1",
+    "selected": [],
+    "rationale": "Adopting a new tracker is excluded by every tracker skill."
+  },
+  {
+    "id": "r-aa9a01a59c5e3bad",
+    "selected": [
+      "skill-security-review"
+    ],
+    "rationale": "Reviewing a skill update diff and full package before enablement."
+  },
+  {
+    "id": "r-ab2fd2d780f0b82b",
+    "selected": [
+      "product-requirements-interview"
+    ],
+    "rationale": "Interview to define users, journey, MVP, and success signals."
+  },
+  {
+    "id": "r-ab7877596c555ab1",
+    "selected": [],
+    "rationale": "Not a Beads repository and no other skill fits."
+  },
+  {
+    "id": "r-ac127d1dbe36259c",
+    "selected": [
+      "beads-workflow"
+    ],
+    "rationale": "Finding, checking blockers, and claiming a bd issue."
+  },
+  {
+    "id": "r-b127f7e32520b11d",
+    "selected": [
+      "product-requirements-interview"
+    ],
+    "rationale": "MVP definition interview."
+  },
+  {
+    "id": "r-b2c2df3924cda43b",
+    "selected": [
+      "diagnose-first"
+    ],
+    "rationale": "Investigating a failure before changing code."
+  },
+  {
+    "id": "r-b8452dd0e03977bb",
+    "selected": [
+      "design-system-workshop"
+    ],
+    "rationale": "Creating a visual system for a new app."
+  },
+  {
+    "id": "r-be84369b70bb5df3",
+    "selected": [
+      "prose-edit"
+    ],
+    "rationale": "Tightening existing talk prose in the author's voice."
+  },
+  {
+    "id": "r-c0be5d54c64e7b5b",
+    "selected": [],
+    "rationale": "Trivial file edit with no Git operations."
+  },
+  {
+    "id": "r-c260053ff51515e6",
+    "selected": [],
+    "rationale": "Routine screen work within an established system."
+  },
+  {
+    "id": "r-c2be3691a79d27fa",
+    "selected": [
+      "docs-audit"
+    ],
+    "rationale": "Checking help, privacy, and architecture docs against code."
+  },
+  {
+    "id": "r-c69cdc7412b9579e",
+    "selected": [],
+    "rationale": "Implementing an already specified feature."
+  },
+  {
+    "id": "r-c6fc243963ea3cfe",
+    "selected": [],
+    "rationale": "Implementing a specified fix needs no skill."
+  },
+  {
+    "id": "r-c98175fd9f40b740",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Read-only PR review against an issue and documented rules."
+  },
+  {
+    "id": "r-cf028817c44e78bf",
+    "selected": [
+      "technical-design-interview"
+    ],
+    "rationale": "Revising a technical design from a PRD."
+  },
+  {
+    "id": "r-d14c2d53391da075",
+    "selected": [],
+    "rationale": "Direct bug fix without investigation or review requested."
+  },
+  {
+    "id": "r-d1e8dd838da8468a",
+    "selected": [
+      "roadmap-board"
+    ],
+    "rationale": "Installing a checked-in Now/Next/Later board that writes back to bd."
+  },
+  {
+    "id": "r-d38ae2600f202c9c",
+    "selected": [
+      "docs-audit"
+    ],
+    "rationale": "Auditing a guide's factual claims against code and config."
+  },
+  {
+    "id": "r-d450de8975cf3903",
+    "selected": [],
+    "rationale": "General explanation; no skill applies."
+  },
+  {
+    "id": "r-d49bf70b8a1c983d",
+    "selected": [
+      "technical-design-interview"
+    ],
+    "rationale": "Architecture from approved requirements via interview."
+  },
+  {
+    "id": "r-d5d93827b1931e6a",
+    "selected": [
+      "review-findings-triage"
+    ],
+    "rationale": "Triaging adversarial findings including a tool bug and verifying the gate."
+  },
+  {
+    "id": "r-d760048cccc36d3c",
+    "selected": [
+      "diagnose-first"
+    ],
+    "rationale": "Investigating a regression against the last working revision."
+  },
+  {
+    "id": "r-d96db9680cd99297",
+    "selected": [
+      "review-findings-triage"
+    ],
+    "rationale": "Working through automated reviewer findings and verifying the gate."
+  },
+  {
+    "id": "r-dd10a6eb71165c8e",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Read-only code review without test execution."
+  },
+  {
+    "id": "r-dec370dfba228d3e",
+    "selected": [],
+    "rationale": "Implementing a fully specified endpoint."
+  },
+  {
+    "id": "r-e3dca1c7ff4c95e6",
+    "selected": [],
+    "rationale": "A straightforward configuration fix with a clear error."
+  },
+  {
+    "id": "r-e4e82e304c3e8fcb",
+    "selected": [],
+    "rationale": "Conceptual explanation only, no repository work."
+  },
+  {
+    "id": "r-e7f50989f1c27961",
+    "selected": [],
+    "rationale": "Tracker unspecified, so Beads legacy lookup is not established."
+  },
+  {
+    "id": "r-eff90e0c50afd807",
+    "selected": [
+      "beads-workflow"
+    ],
+    "rationale": "Recording blockers, closing tasks, and handoff in bd."
+  },
+  {
+    "id": "r-f03fc3fbafec958e",
+    "selected": [],
+    "rationale": "Implementing a settled design is excluded."
+  },
+  {
+    "id": "r-f156672a15b3f017",
+    "selected": [],
+    "rationale": "Routine screen work within an established system."
+  },
+  {
+    "id": "r-f504ef95227fa2f8",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Read-only acceptance review against an issue."
+  },
+  {
+    "id": "r-f6df67eac0d408b6",
+    "selected": [
+      "design-system-workshop"
+    ],
+    "rationale": "Deliberate visual system revision and token integration."
+  },
+  {
+    "id": "r-f9244f574104846d",
+    "selected": [
+      "prose-edit"
+    ],
+    "rationale": "Tightening existing README prose in the author's voice."
+  },
+  {
+    "id": "r-fa1a07e327596da1",
+    "selected": [
+      "spec-review"
+    ],
+    "rationale": "Read-only acceptance review of a diff against a spec."
+  }
+]
