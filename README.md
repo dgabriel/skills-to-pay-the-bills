@@ -97,6 +97,8 @@ mkdir -p /path/to/my-app/.pi/skills
 cp -R skills/git-workflow /path/to/my-app/.pi/skills/
 ```
 
+Prefer installing one skill at a time conversationally? [prompts/install-skill.md](prompts/install-skill.md) has a ready-to-paste install prompt for each skill, with its dependencies stated inline.
+
 These examples assume no existing destination skill. Check before copying; updates should deliberately replace a copy after reviewing local changes. For personal installation, use the personal root in the table. Avoid duplicate scopes with the same skill name. If the new skill is absent, refresh discovery or restart the host. Codex CLI/IDE also provides `/skills` and a `$` picker; Claude Code exposes `/name`; after editing skills in a Pi session, run `/reload`. See [official Codex skill documentation](https://learn.chatgpt.com/docs/build-skills), [Claude Code skill documentation](https://code.claude.com/docs/en/skills), and [Pi skill documentation](https://github.com/badlogic/pi-mono/blob/main/packages/coding-agent/docs/skills.md) (checked 2026-12-05).
 
 ```text
